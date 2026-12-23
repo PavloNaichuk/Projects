@@ -32,7 +32,7 @@ python-dotenv==1.2.3
 redis==8.0.1
 requests==2.34.2
 service-identity==26.1.0
-sqlparse==0.6.0
+sqlparse==0.6.1
 tomli==2.4.1
 Twisted==26.10.0
 txaio==26.6.1
